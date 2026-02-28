@@ -1,0 +1,2 @@
+{"message_id":"m1","timestamp":"2026-02-27T21:34:56.197Z","raw_text":"bug: crash on save","extracted_fields":{"actual":"crash on save"},"action_taken":"DRAFT_ISSUE","outcome_status":"drafted"}
+{"message_id":"m2","timestamp":"2026-02-27T21:34:56.207Z","raw_text":"expected: x\nactual: y","extracted_fields":{"expected":"x","actual":"y"},"action_taken":"REQUEST_DETAILS","outcome_status":"needs_info"}

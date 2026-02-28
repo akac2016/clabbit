@@ -1,0 +1,38 @@
+_metadata:
+  major_version: 1
+  minor_version: 1
+
+display_information:
+  name: Clabbit
+  description: Turns messy user feedback into structured triage actions.
+  background_color: "#1f2937"
+
+features:
+  bot_user:
+    display_name: Clabbit
+    always_online: false
+  slash_commands:
+    - command: /triage-email
+      url: https://example.com/slack/events
+      description: Triage pasted email feedback in DM.
+      usage_hint: "Paste email body after command"
+      should_escape: false
+
+oauth_config:
+  scopes:
+    bot:
+      - channels:history
+      - chat:write
+      - commands
+
+settings:
+  event_subscriptions:
+    request_url: https://example.com/slack/events
+    bot_events:
+      - message.channels
+  interactivity:
+    is_enabled: true
+    request_url: https://example.com/slack/events
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false
